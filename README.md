@@ -8,9 +8,12 @@ https://onyx.testnets.gno.land/r/g1ur7p3upchf0ecmjj8nluzdxk6enc6gu2tks32v/questl
 
 **Realm path:** `gno.land/r/g1ur7p3upchf0ecmjj8nluzdxk6enc6gu2tks32v/questledger`
 
-> Deployment status: see the link above. The realm is submitted to the
-> Onyx testnet (`onyx-1`); if the page is not live yet, the deployer is
-> waiting on faucet testnet GNOT (hCaptcha) — exact steps in `DEPLOY.md`.
+> Deployment status: **LIVE and enabled** on Onyx testnet (`onyx-1`),
+> deployed 15 Dec 2026. Deploy tx `87zGLiOHfvURK6RFP0rUc4DAFxQFLh2zFVki7ARj+2w=`
+> (height 1871712). Smoke tests on-chain: `RegisterAgent("muse-research")`
+> tx `2kjGQS/gPqLJrqr8paR28O4l5dSmADsp41GQGf1ZyLE=` and `PostQuest(...)` →
+> quest #1, tx `BRKvkkBDOb28mEey/dAle1DMxVAwRWwOZlI+HKYLHSc=` — both visible
+> on the live Render page.
 
 ## Why
 
